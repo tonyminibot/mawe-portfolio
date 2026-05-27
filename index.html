@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Alex Rivera — Product Designer & Developer." />
+  <title>Alex Rivera — Designer & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="nav__brand">AR.</a>
+    <nav class="nav__links" aria-label="primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero__eyebrow">Portfolio · 2026</p>
+      <h1 id="hero-title" class="hero__title">
+        Alex Rivera
+      </h1>
+      <p class="hero__role">
+        Product Designer <span class="amp">&amp;</span> Front-End Developer
+      </p>
+      <p class="hero__sub">
+        I build calm, useful interfaces for people on the internet.
+      </p>
+      <div class="hero__cta">
+        <a class="btn" href="#projects">See work</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <p class="section__label">01 — About</p>
+      <h2 id="about-title" class="section__title">A short bio.</h2>
+      <div class="about">
+        <p>
+          I'm a designer-developer based in Lisbon, working at the seam between
+          interface and engineering. I care about typography, motion that means
+          something, and shipping things that feel light.
+        </p>
+        <p>
+          Previously: design systems at <em>Northwind</em>, product at
+          <em>Layer&nbsp;0</em>. Currently freelancing and writing about quiet
+          software.
+        </p>
+        <ul class="about__meta">
+          <li><span>Based in</span>Lisbon, PT</li>
+          <li><span>Focus</span>Web, brand, prototypes</li>
+          <li><span>Status</span>Open to projects</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <p class="section__label">02 — Projects</p>
+      <h2 id="projects-title" class="section__title">Selected work.</h2>
+
+      <ol class="projects">
+        <li class="project">
+          <div class="project__head">
+            <h3>Field Notes</h3>
+            <span class="project__year">2025</span>
+          </div>
+          <p class="project__desc">
+            A minimal writing app for researchers. Local-first, keyboard-driven,
+            built with web components.
+          </p>
+          <p class="project__tags">Design · Engineering · TypeScript</p>
+        </li>
+
+        <li class="project">
+          <div class="project__head">
+            <h3>Northwind DS</h3>
+            <span class="project__year">2024</span>
+          </div>
+          <p class="project__desc">
+            A 200-component design system used across six product teams.
+            Tokens, docs, and a hands-on contribution model.
+          </p>
+          <p class="project__tags">Design systems · Figma · React</p>
+        </li>
+
+        <li class="project">
+          <div class="project__head">
+            <h3>Layer 0 Dashboard</h3>
+            <span class="project__year">2023</span>
+          </div>
+          <p class="project__desc">
+            Rebuilt the core observability dashboard. Reduced time-to-insight
+            by 40% for on-call engineers.
+          </p>
+          <p class="project__tags">Product · UX · Data viz</p>
+        </li>
+
+        <li class="project">
+          <div class="project__head">
+            <h3>Quiet Type</h3>
+            <span class="project__year">2022</span>
+          </div>
+          <p class="project__desc">
+            A personal type foundry exploring serif revivals. Two families
+            shipped, one in progress.
+          </p>
+          <p class="project__tags">Type design · Side project</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--contact" aria-labelledby="contact-title">
+      <p class="section__label">03 — Contact</p>
+      <h2 id="contact-title" class="section__title">Let's talk.</h2>
+      <p class="contact__lede">
+        Have a project, a question, or a coffee recommendation? I'd love to hear from you.
+      </p>
+      <a class="contact__mail" href="mailto:hello@alexrivera.example">hello@alexrivera.example</a>
+      <ul class="contact__links">
+        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub ↗</a></li>
+        <li><a href="https://www.are.na" target="_blank" rel="noopener">Are.na ↗</a></li>
+        <li><a href="https://read.cv" target="_blank" rel="noopener">Read.cv ↗</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Alex Rivera. Built quietly.</p>
+  </footer>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
